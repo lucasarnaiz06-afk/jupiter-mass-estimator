@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Generated analysis outputs
+jupiter_mass_outputs/
+OUT*/
+OUTPUT*/
+OUTPUTS*/
+*WORKED*/
+*faulty*/
